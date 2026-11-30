@@ -35,24 +35,29 @@ Este documento explica cómo trabajo, cómo escribo y cómo me gusta que me ayud
 - **Rigor absoluto: nunca inventar cifras, resultados ni referencias.** Toda cifra se verifica contra los datos o los scripts, y toda referencia contra su fuente (para ACL, exportar el BibTeX desde la propia Anthology). Las afirmaciones van con sus salvedades.
 - **Consistencia** en todo el documento: nombres, rutas, términos y formato.
 - **Verificar antes de cerrar:** compilar, revisar que no queden `\ref` ni `\cite` rotos y que no hayan cambiado cifras.
-- **Los commits los hago yo.** No hacer commit ni push por mi cuenta; dejarme los comandos. En este computador, si el commit falla por el *hook* (`no ssh cert is found`), hay que correr `ussh` antes. No saltarse el *hook* con `--no-verify`.
+- **Los commits los hago yo.** No hacer commit ni push por mi cuenta; dejarme los comandos, y siempre **todo en un solo commit** por repositorio. En este computador, si el commit falla por el *hook* (`no ssh cert is found`), hay que correr `ussh` antes. No saltarse el *hook* con `--no-verify`.
 
 ---
 
 ## 3. Cómo escribo la tesis
 
 ### La referencia es mi memoria
-- **La memoria es el modelo de escritura.** La reescribí muchas veces con el feedback de mis profesores y tuvo muy buena nota. Cada capítulo del magíster debe seguir su estructura, su tono y sus giros, adaptados al magíster. Está en `memoria_ing_civil/manuscrito/` (los `.tex`) y en `memoria_ing_civil/memoria_agustin_solis_meza.pdf`.
+- **La memoria es el modelo de forma, no de foco.** La reescribí muchas veces con el feedback de mis profesores y tuvo muy buena nota, así que cada capítulo del magíster sigue su estructura, su tono y sus giros. Pero el magíster es de **ciencia de datos, no de ingeniería**: el aporte no se presenta como "de ingeniería", sino como un problema de datos, los métodos para resolverlo y cómo se validan. Está en `memoria_ing_civil/manuscrito/` (los `.tex`) y en `memoria_ing_civil/memoria_agustin_solis_meza.pdf`.
+- **Hacia dónde se orienta el magíster:** lo define la sesión 4 del seminario (`seminario_1/material_curso/sesion_4_presentacion_final.pdf`): partir por el problema, mostrar los datos, explicar la relevancia y el sello de ciencia de datos (el problema de datos, los métodos y la validación), y conectar cada objetivo con su método y su estado. El contenido sigue mi propuesta inscrita (`seminario_1/entregas/entrega_2_inscripcion_tema/propuesta_tesis.md`).
+- **Mi formación del magíster** (para el foco): Procesamiento de Lenguaje Natural, Deep Learning, Minería de Datos, Procesamiento Masivo de Datos, Visualización de Información, Pensamiento Estadístico, Privacidad de Datos, Inteligencia Computacional, Bases de Datos y Proyecto de Ciencia de Datos.
+- **El análisis es amplio, no solo un contraste.** No se trata únicamente de comparar discurso y voto: también hay que entender cómo varía el discurso entre canales y partidos, y cómo se estructura el voto (cohesión, alineamientos, diferencias por tema, gobierno u oposición). Es un análisis grande de datos vinculado a la ciencia política.
 - Se puede reciclar texto de la memoria y de mis propuestas (motivación, datos, problema). No es una preocupación: la propuesta del magíster no pasa por revisión de similitud y la continuidad la dije en la primera clase.
-- **Cómo es una buena introducción (la de la memoria):** abre diciendo qué construye la tesis, con qué fin y cuál es su aporte central; sigue con un párrafo de contribuciones donde la de ingeniería va primero (recolección, resolución de entidades, normalización, transferencia de dominio con validación, *pipeline* reproducible) y la analítica después; luego vienen contexto y motivación, descripción del problema (cerrando con "la pregunta central que articula el trabajo"), objetivos (con la frase "Los objetivos específicos concretan la contribución..."), alcances, y método y estructura.
+- **Cómo es una buena introducción (la de la memoria, adaptada):** abre diciendo qué desarrolla la tesis, con qué fin y sobre qué datos; sigue con un párrafo de contribuciones donde la metodológica va primero (recolección y construcción de la base, resolución de entidades, normalización, aplicación y evaluación de modelos por fuente, *pipeline* reproducible) y la analítica después; luego vienen contexto y motivación, descripción del problema (cerrando con "la pregunta central que articula el trabajo"), objetivos (con la frase "Los objetivos específicos concretan la contribución..."), alcances, y método y estructura.
 - **Lo que no me gustó (no repetir):** una introducción genérica que hablaba de "dos focos" y de "el aporte central es de ciencia de datos" sin decir qué se construye; y un párrafo suelto sobre el origen del proyecto en la apertura. El proyecto INA se menciona una vez, dentro del contexto.
-- En el magíster, la recolección de datos, la construcción del sistema reproducible y su validación siguen siendo tan importantes como antes; lo nuevo es entrar más en los modelos (tema, argumentos, postura, valores con Schwartz y MFT, emociones) y en cómo se evalúan.
+- En el magíster, la recolección de datos, la construcción de la base y del sistema reproducible y su validación siguen siendo tan importantes como antes; lo nuevo es entrar más en los modelos (tema, argumentos, postura, valores con Schwartz y MFT, emociones), en cómo se evalúan y en un análisis más amplio del discurso y del voto.
 
 ### Puntuación y tono
 - **Nunca incisos con guiones** (ni `--`, ni `–`, ni `—`): se ven escritos por IA. Los incisos van entre comas o entre paréntesis. El guion solo se usa en rangos numéricos (2017-2022) y en palabras compuestas.
 - Tono de tesis serio y formal, pero claro. Si algo "suena poco de tesis", se reescribe.
 - Siglas y jerga se definen la primera vez que aparecen.
 - Frente a cada afirmación, una salvedad cuando corresponde; nada de sobreafirmar.
+- Pero tampoco hay que achicar el trabajo: evitar frases que lo hagan sonar a menos, como "la tesis no entrena modelos desde cero ni construye conjuntos anotados", aunque sean ciertas. Se dice lo que sí se hace (evaluar modelos existentes con recursos anotados disponibles).
+- Evitar palabras que suenen demasiado fuertes o rebuscadas, como "límites deliberados"; mejor "conviene precisar algunos límites del trabajo".
 
 ### Reglas de los talleres de escritura (Sebastián Sepúlveda, sesiones 1 y 2)
 - **Estructura IMRD.** La introducción responde *¿qué?* y *¿por qué?* (contexto, justificación, objetivos, y opcionalmente alcances, método y estructura). El marco teórico responde *¿cómo?* y *¿con qué herramientas?* y sigue una lógica deductiva (marco conceptual, estado del arte, antecedentes). La metodología, *¿qué método, procedimientos y materiales?*
